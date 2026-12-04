@@ -1,0 +1,13 @@
+{
+ "command": "python3 -m cain_products selftest proof-exchange",
+ "result": "4 checks pass",
+ "checks": [
+  "only_chosen_items_shared",
+  "package_verifies",
+  "altered_item_fails",
+  "unpinned_key_fails"
+ ],
+ "example_command": "python3 -m cain_products run proof-exchange --input example/input.json",
+ "example_result": "see output.json",
+ "evidence_class": "MEASURED_LOCAL_SOURCE_WITHHELD"
+}
